@@ -1,4 +1,4 @@
-# Init server
+# init server
 ```go
 import "github.com/gojuukaze/YTask/v2"
 
@@ -9,7 +9,7 @@ ser := ytask.Server.NewServer(
 )
 ```
 
-# Server config
+# server config
 | Config        | require | default | code                         | other                                            |
 |---------------|---------|---------|------------------------------|--------------------------------------------------|
 | Broker        | \*      |         | ytask\.Config\.Broker        |                                                  |
@@ -21,7 +21,7 @@ ser := ytask.Server.NewServer(
 * StatusExpires, ResultExpires is not valid for Mongo backend, 0 means no storage, > 0 means permanent storage
   
 
-# Add worker func
+# add worker func
 
 ```go
 func addFunc(a,b int) (int, bool){
@@ -34,7 +34,7 @@ func addFunc(a,b int) (int, bool){
 ser.Add("group1","add",addFunc)
 ```
 
-# Run and shutdown
+# run and shutdown
 ```go
 // group1 : run group name
 // 3 : number of worker goroutine
