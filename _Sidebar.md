@@ -16,8 +16,8 @@
 
 * **[server](https://github.com/gojuukaze/YTask/wiki/server)**
     * [server config](https://github.com/gojuukaze/YTask/wiki/server#server-config)
-    * [add worker](https://github.com/gojuukaze/YTask/wiki/serve#add-worker-func)
-    * [run and shutdown](https://github.com/gojuukaze/YTask/wiki/serve#run-and-shutdown)
+    * [add worker](https://github.com/gojuukaze/YTask/wiki/server#add-worker-func)
+    * [run and shutdown](https://github.com/gojuukaze/YTask/wiki/server#run-and-shutdown)
 * **[client](https://github.com/gojuukaze/YTask/wiki/client)**
     * [get client](https://github.com/gojuukaze/YTask/wiki/client#get-client)
     * [send message](https://github.com/gojuukaze/YTask/wiki/client#send-msg)
