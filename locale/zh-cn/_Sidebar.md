@@ -24,7 +24,7 @@
     * [获取结果](https://github.com/gojuukaze/YTask/wiki/client-zh-cn#获取结果)
 * **[重试](https://github.com/gojuukaze/YTask/wiki/retry-zh-cn)**
     * [设置重试次数](https://github.com/gojuukaze/YTask/wiki/retry-zh-cn#设置重试次数)
-    * [禁用重试](https://github.com/gojuukaze/YTask/wiki/retyy-zh-cn#禁用重试)
+    * [禁用重试](https://github.com/gojuukaze/YTask/wiki/retry-zh-cn#禁用重试)
 * **[延时任务](https://github.com/gojuukaze/YTask/wiki/delay-zh-cn)**
 * **[broker](https://github.com/gojuukaze/YTask/wiki/broker-zh-cn)**
     * [redis broker](https://github.com/gojuukaze/YTask/wiki/broker-zh-cn#redisbroker)
