@@ -1,3 +1,12 @@
+# Delay
+Run server with enableDelayServer=true
+
+```go
+ser := ytask.Server.NewServer(...)
+
+ser.Run("group", 10, true)
+```
+
 # RunAfter
 
 ```go
