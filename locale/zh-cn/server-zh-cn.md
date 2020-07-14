@@ -56,16 +56,18 @@ func Add(ctl *controller.TaskCtl, a int, b int) (int, int) {
 ```go
 // group1 : 运行的组名
 // 3 : 并发任务数
-ser.Run("group1",3)
+// false : 是否开启延时任务
+ser.Run("group1", 3, false)
 
 quit := make(chan os.Signal, 1)
 signal.Notify(quit, syscall.SIGINT, syscall.SIGTERM)
 <-quit
 ser.Shutdown(context.Background())
 ```
-> v2.2+支持运行不同的组，比如：
-> ```go
-> ser:=ytask.Server.NewServer(...)
-> ser.Run("g1",1)
-> ser.Run("g2",1)
-> ``` 
+* v2.2.0+ 支持运行不同的组，比如：
+  
+  ```go
+  ser:=ytask.Server.NewServer(...)
+  ser.Run("g1",1)
+  ser.Run("g2",1)
+  ``` 
