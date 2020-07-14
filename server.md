@@ -38,7 +38,8 @@ ser.Add("group1","add",addFunc)
 ```go
 // group1 : run group name
 // 3 : number of worker goroutine
-ser.Run("group1",3)
+// false: enableDelayServer
+ser.Run("group1",3, false)
 
 quit := make(chan os.Signal, 1)
 signal.Notify(quit, syscall.SIGINT, syscall.SIGTERM)
@@ -47,9 +48,10 @@ ser.Shutdown(context.Background())
 ```
 
 
-> v2.2+ can run multiple groups with the same server.  
-> ```go
-> ser:=ytask.Server.NewServer(...)
-> ser.Run("g1",1)
-> ser.Run("g2",1)
-> ``` 
+* v2.2.0+ can run multiple groups with the same server.  
+  
+  ```go
+  ser:=ytask.Server.NewServer(...)
+  ser.Run("g1",1)
+  ser.Run("g2",1)
+  ``` 
