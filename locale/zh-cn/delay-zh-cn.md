@@ -1,3 +1,12 @@
+# 开启延时任务
+运行server时，把enableDelayServer设为true
+
+```go
+ser := ytask.Server.NewServer(...)
+
+ser.Run("group", 10 true)
+```
+
 # RunAfter
 
 ```go
