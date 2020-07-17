@@ -18,6 +18,7 @@
   * [服务端配置](https://github.com/gojuukaze/YTask/wiki/server-zh-cn#服务端配置)
   * [注册任务](https://github.com/gojuukaze/YTask/wiki/server-zh-cn#注册任务)
   * [运行与停止](https://github.com/gojuukaze/YTask/wiki/server-zh-cn#运行与停止)
+  * [运行多个group](https://github.com/gojuukaze/YTask/wiki/server-zh-cn#运行多个group)
 * **[客户端](https://github.com/gojuukaze/YTask/wiki/client-zh-cn)**
   * [获取连接](https://github.com/gojuukaze/YTask/wiki/client-zh-cn#获取连接)
   * [发送信息](https://github.com/gojuukaze/YTask/wiki/client-zh-cn#发送信息)

@@ -48,10 +48,16 @@ ser.Shutdown(context.Background())
 ```
 
 
-* v2.2.0+ can run multiple groups with the same server.  
   
-  ```go
-  ser:=ytask.Server.NewServer(...)
-  ser.Run("g1",1)
-  ser.Run("g2",1)
-  ``` 
+
+
+# run multi group
+
+* requirement: V2.2.0+ 
+
+```go
+ser:=ytask.Server.NewServer(...)
+
+ser.Run("g1", 5)
+ser.Run("g2", 5)
+```

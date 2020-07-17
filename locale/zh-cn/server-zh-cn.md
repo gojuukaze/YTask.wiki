@@ -64,10 +64,14 @@ signal.Notify(quit, syscall.SIGINT, syscall.SIGTERM)
 <-quit
 ser.Shutdown(context.Background())
 ```
-* v2.2.0+ 支持运行不同的组，比如：
+
+# 运行多个group
+
+* V2.2.0+ 才支持
   
-  ```go
-  ser:=ytask.Server.NewServer(...)
-  ser.Run("g1",1)
-  ser.Run("g2",1)
-  ``` 
+```go
+ser:=ytask.Server.NewServer(...)
+
+ser.Run("g1", 5)
+ser.Run("g2", 5)
+``` 
