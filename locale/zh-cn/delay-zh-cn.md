@@ -4,7 +4,7 @@
 ```go
 ser := ytask.Server.NewServer(...)
 
-ser.Run("group", 10 true)
+ser.Run("group", 10, true)
 ```
 
 # RunAfter
