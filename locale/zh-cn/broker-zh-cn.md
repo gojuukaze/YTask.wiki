@@ -33,17 +33,16 @@ ytask.Broker.NewRabbitMqBroker("127.0.0.1", "5672", "guest", "guest", "")
 ```go
 type BrokerInterface interface {
     // 获取任务
-	Next(queryName string) (message.Message, error)
+    Next(queryName string) (message.Message, error)
     // 发送任务
-	Send(queryName string, msg message.Message) error
+    Send(queryName string, msg message.Message) error
     // 把任务插到队头
-    //  - 如果你的broker不支持，也没有优先队列这样的替代方案，则可以服用Send。
-    //  - 这样做会影响延时任务的处理时间
-	LSend(queryName string, msg message.Message) error
-	// 建立连接
-	Activate()
-	SetPoolSize(int)
-	GetPoolSize()int
+    //  - 如果你的broker不支持，也没有优先队列这样的替代方案，则可以复用Send（这样做会影响延时任务的处理时间）。
+    LSend(queryName string, msg message.Message) error
+    // 建立连接
+    Activate()
+    SetPoolSize(int)
+    GetPoolSize()int
     // 用当前broker的配置生成个新的broker
     Clone() BrokerInterface
 }
