@@ -24,7 +24,7 @@ import "github.com/gojuukaze/YTask/v2"
 // guest : username
 // guest : password
 
-ytask.Broker.NewRabbitMqBroker("127.0.0.1", "5672", "guest", "guest")
+ytask.Broker.NewRabbitMqBroker("127.0.0.1", "5672", "guest", "guest", "")
 ```
 
 # 自定义broker
