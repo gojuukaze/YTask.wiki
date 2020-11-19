@@ -29,6 +29,8 @@ ytask.Backend.NewMemCacheBackend("127.0.0.1", "11211", 10)
 
 # mongoBackend
 
+不支持设置过期时间，0代表不存储，>0代表永久存储
+
 ```go
 import "github.com/gojuukaze/YTask/v2"
 

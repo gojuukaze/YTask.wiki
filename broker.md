@@ -24,6 +24,16 @@ import "github.com/gojuukaze/YTask/v2"
 ytask.Broker.NewRabbitMqBroker("127.0.0.1", "5672", "guest", "guest", "")
 ```
 
+# rocketMqBroker(immature)
+
+see : [#17](https://github.com/gojuukaze/YTask/pull/17)
+
+```go
+import "github.com/gojuukaze/YTask/v2"
+
+ytask.Broker.NewRocketMqBroker("127.0.0.1", "9876")
+```
+
 # custom broker
 ```go
 type BrokerInterface interface {

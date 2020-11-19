@@ -27,6 +27,17 @@ import "github.com/gojuukaze/YTask/v2"
 ytask.Broker.NewRabbitMqBroker("127.0.0.1", "5672", "guest", "guest", "")
 ```
 
+# rocketMqBroker(不完善)
+
+还不完善，不建议在延时任务中使用，具体见 : [#17](https://github.com/gojuukaze/YTask/pull/17)
+
+```go
+import "github.com/gojuukaze/YTask/v2"
+
+ytask.Broker.NewRocketMqBroker("127.0.0.1", "9876")
+```
+
+
 # 自定义broker
 你可以自行定义broker。需要注意，因为系统中会调用`SetPoolSize`设置连接池，所以初始化broker时不要建立连接，调用`Activate()`时再建立。
 如果你的broker不支持连接池，那可以不用管Activate,SetPoolSize,GetPoolSize三个方法，直接返回空就行。
