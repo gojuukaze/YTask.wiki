@@ -30,7 +30,7 @@
 * **[broker](https://github.com/gojuukaze/YTask/wiki/broker)**
   * [redis broker](https://github.com/gojuukaze/YTask/wiki/broker#redisbroker)
   * [rabbitmq broker](https://github.com/gojuukaze/YTask/wiki/broker#rabbitmqbroker)
-  * [rocketmq broker(immature)](https://github.com/gojuukaze/YTask/wiki/broker#rocketMqBroker(immature))
+  * [rocketmq broker](https://github.com/gojuukaze/YTask/wiki/broker#rocketMqBroker)
   * [custom broker](https://github.com/gojuukaze/YTask/wiki/broker#custom-broker)
 * [backend](https://github.com/gojuukaze/YTask/wiki/backend)
   * [redis backend](https://github.com/gojuukaze/YTask/wiki/backend#redisbackend)
