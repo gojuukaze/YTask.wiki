@@ -34,6 +34,25 @@ func addFunc(a,b int) (int, bool){
 ser.Add("group1","add",addFunc)
 ```
 
+# callback
+
+v2.4+
+
+```go
+func addFunc(a,b int) (int, bool){
+    return a+b, true
+}
+
+func callbackFunc(a,b int, result *message.Result) {
+    if result.IsSuccess(){
+          // do ...
+    }else {
+         // do ...
+    }
+}
+ser.Add("group1", "add", addFunc, callbackFunc)
+```
+
 # run and shutdown
 ```go
 // group1 : run group name

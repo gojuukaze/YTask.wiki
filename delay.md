@@ -7,6 +7,15 @@ ser := ytask.Server.NewServer(...)
 ser.Run("group", 10, true)
 ```
 
+or use config (v2.4+)
+
+```go
+config:=config.NewConfig(
+    config.EnableDelayServer(true),
+    config.delayServerQueueSize(50), // 本地队列大小
+)
+```
+
 # RunAfter
 
 ```go
