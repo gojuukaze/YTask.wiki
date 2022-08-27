@@ -4,7 +4,7 @@ YTask 是一个golang异步任务/队列 框架
 
 # 安装
 ```bash
-go get -u github.com/gojuukaze/YTask/v2
+go get -u github.com/gojuukaze/YTask/v3
 ```
 
 # 特点

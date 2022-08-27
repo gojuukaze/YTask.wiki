@@ -4,7 +4,7 @@ YTask使用broker与任务队列通信，发送或接收任务。
 # redisBroker
 
 ```go
-import "github.com/gojuukaze/YTask/v2"
+import "github.com/gojuukaze/YTask/v3"
 
 // 127.0.0.1 : host
 // 6379 : port
@@ -18,7 +18,7 @@ ytask.Broker.NewRedisBroker("127.0.0.1", "6379", "", 0, 10)
 # rabbitMqBroker
 
 ```go
-import "github.com/gojuukaze/YTask/v2"
+import "github.com/gojuukaze/YTask/v3"
 // 127.0.0.1 : host
 // 5672 : port
 // guest : username
@@ -32,7 +32,7 @@ ytask.Broker.NewRabbitMqBroker("127.0.0.1", "5672", "guest", "guest", "")
 不建议在延时任务中使用
 
 ```go
-import "github.com/gojuukaze/YTask/v2"
+import "github.com/gojuukaze/YTask/v3"
 
 ytask.Broker.NewRocketMqBroker([]string{"127.0.0.1:9876"},[]string{"127.0.0.1:10911"})
 

@@ -1,7 +1,7 @@
 # 获取连接
 获取连接前一样需要初始化Server，然后调用`GetClient()`。`NewServer`的参数可以和服务端不同，但建议使用相同的参数配置
 ```go
-import "github.com/gojuukaze/YTask/v2"
+import "github.com/gojuukaze/YTask/v3"
 
 ser := ytask.Server.NewServer(
 		ytask.Config.Broker(&broker),

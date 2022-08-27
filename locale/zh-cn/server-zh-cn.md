@@ -1,7 +1,7 @@
 # 服务端
 * 使用`NewServer()`初始化服务，其参数是server的配置，所有配置在下面
 ```go
-import "github.com/gojuukaze/YTask/v2"
+import "github.com/gojuukaze/YTask/v3"
 
 ser := ytask.Server.NewServer(
 		ytask.Config.Broker(&broker),

@@ -1,7 +1,7 @@
 # write to file
 ```go
 import (
-"github.com/gojuukaze/YTask/v2/log"
+"github.com/gojuukaze/YTask/v3/log"
 "github.com/gojuukaze/go-watch-file")
 
 

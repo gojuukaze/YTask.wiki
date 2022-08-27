@@ -11,7 +11,7 @@ const (
 
 # compare err
 ```go
-import 	"github.com/gojuukaze/YTask/v2/yerrors"
+import 	"github.com/gojuukaze/YTask/v3/yerrors"
 yerrors.IsEqual(err, yerrors.ErrTypeNilResult)
 
 ```

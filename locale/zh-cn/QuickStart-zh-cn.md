@@ -5,7 +5,7 @@ package main
 
 import (
 	"context"
-	"github.com/gojuukaze/YTask/v2"
+	"github.com/gojuukaze/YTask/v3"
 	"os"
 	"os/signal"
 	"syscall"
@@ -65,8 +65,8 @@ package main
 
 import (
 	"fmt"
-	"github.com/gojuukaze/YTask/v2"
-	"github.com/gojuukaze/YTask/v2/server"
+	"github.com/gojuukaze/YTask/v3"
+	"github.com/gojuukaze/YTask/v3/server"
 	"time"
 )
 

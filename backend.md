@@ -1,7 +1,7 @@
 # redisBackend
 
 ```go
-import "github.com/gojuukaze/YTask/v2"
+import "github.com/gojuukaze/YTask/drives/redis/v3"
 
 // 127.0.0.1 : host
 // 6379 : port
@@ -11,13 +11,13 @@ import "github.com/gojuukaze/YTask/v2"
 //      default value is min(10, numWorkers) at the server
 //      default value is 10 at the client
 
-ytask.Backend.NewRedisBackend("127.0.0.1", "6379", "", 0, 10)
+b:=redis.NewRedisBackend("127.0.0.1", "6379", "", 0, 10)
 ```
 
 # memCacheBackend
 
 ```go
-import "github.com/gojuukaze/YTask/v2"
+import "github.com/gojuukaze/YTask/drives/memcache/v3"
 
 // 127.0.0.1 : host
 // 11211 : port
@@ -25,22 +25,28 @@ import "github.com/gojuukaze/YTask/v2"
 //      default value is min(10, numWorkers) at the server
 //      default value is 10 at the client
 
-ytask.Backend.NewMemCacheBackend("127.0.0.1", "11211", 10)
+b := memcache.NewMemCacheBackend([]string{"127.0.0.1:11211"}, 10)
 ```
 
 # mongoBackend
 
+If you are upgrading from v2 and want to keep old data, use ``mongo`` , otherwise use ``mongo2``
+
+* MongoBackend does not need to set up connection pool size
+* If you need to set the expiration time, you can only set it in the ``NewMongoBackend()`` function, and it cannot be modified later after it is set.  
+  If you want to modify it, you can only manually modify the index of the corresponding table in MongoDB (modify ExpireAfterSeconds)
 ```go
-import "github.com/gojuukaze/YTask/v2"
+import "github.com/gojuukaze/YTask/drives/mongo2/v3"
 
 // 127.0.0.1 : host
 // 27017 : port
 // "" : username
 // "" : password
-// "task": db
-// "taks": collection
+// "test": db
+// "test": collection
+// 20: Expiration time, in seconds
 
-ytask.Backend.NewMongoBackend("127.0.0.1", "27017", "", "", "task", "task")
+backend := mongo2.NewMongoBackend("127.0.0.1", "27017", "", "", "test", "test", 20)
 ```
 
 # custom backend

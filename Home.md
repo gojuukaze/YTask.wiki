@@ -3,8 +3,17 @@ YTask is an asynchronous task queue for handling distributed jobs in golang
 
 
 # Install
+
 ```bash
-go get -u github.com/gojuukaze/YTask/v2
+# install core
+go get -u github.com/gojuukaze/YTask/v3
+
+#install broker and backend
+go get -u github.com/gojuukaze/YTask/drives/redis/v3
+go get -u github.com/gojuukaze/YTask/drives/rabbitmq/v3
+go get -u github.com/gojuukaze/YTask/drives/mongo2/v3
+go get -u github.com/gojuukaze/YTask/drives/memcache/v3
+
 ```
 
 # Feature

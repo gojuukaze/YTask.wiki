@@ -1,36 +1,29 @@
 # redisBroker
 
 ```go
-import "github.com/gojuukaze/YTask/v2"
+import "github.com/gojuukaze/YTask/drives/redis/v3"
 
 // 127.0.0.1 : host
 // 6379 : port
 // "" : password
 // 0 : db
 // 10 : Maximum number of idle connections in the client pool.
-//      If clientPoolSize<=0, clientPoolSize=10
-ytask.Broker.NewRedisBroker("127.0.0.1", "6379", "", 0, 10)
+redis.NewRedisBroker("127.0.0.1", "6379", "", 0, 10)
 ```
 
 # rabbitMqBroker
 
 ```go
-import "github.com/gojuukaze/YTask/v2"
+import "github.com/gojuukaze/YTask/drives/rabbitmq/v3"
 // 127.0.0.1 : host
 // 5672 : port
 // guest : username
 // guest : password
 
-ytask.Broker.NewRabbitMqBroker("127.0.0.1", "5672", "guest", "guest", "")
+rabbitmq.NewRabbitMqBroker("127.0.0.1", "5672", "guest", "guest", "")
 ```
 
-# rocketMqBroker
-
-```go
-import "github.com/gojuukaze/YTask/v2"
-
-ytask.Broker.NewRocketMqBroker([]string{"127.0.0.1:9876"},[]string{"127.0.0.1:10911"})
-```
+# rocketMqBroker (no longer supported)
 
 # custom broker
 ```go
